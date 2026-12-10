@@ -1,36 +1,25 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MentalHelp
 
-## Getting Started
+**MentalHelp** ist eine Plattform, die Kindern und Jugendlichen in Deutschland dabei hilft, passende Beratungs- und Unterstützungsangebote zu finden.
 
-First, run the development server:
+Die Website bündelt verschiedene Hilfsangebote und macht sie über eine zentrale Suche und thematische Kategorien leichter zugänglich.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+**Website:** https://mentalhelp-web.github.io/main/
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Funktionen
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Angebotssuche:** Beratungs- und Unterstützungsangebote durchsuchen.
+- **Filter:** Angebote nach Themen und Beratungsformen eingrenzen.
+- **Thematische Kategorien:** Orientierung bei unterschiedlichen persönlichen und sozialen Belastungen.
+- **Soforthilfe:** Schneller Zugang zu wichtigen Anlaufstellen.
+- **Informationen:** Übersichtliche Darstellung der verfügbaren Hilfsangebote.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Hinweis
 
-## Learn More
+MentalHelp ist ein Informations- und Orientierungsangebot. Die Website ersetzt keine professionelle Beratung oder medizinische beziehungsweise psychotherapeutische Behandlung.
 
-To learn more about Next.js, take a look at the following resources:
+Bei akuter Gefahr sollte unmittelbar professionelle Hilfe in Anspruch genommen werden.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*Ein Projekt zur besseren Auffindbarkeit von Hilfsangeboten für Kinder und Jugendliche.*
