@@ -6,11 +6,13 @@
   --foreground: #243b35;
 }
 
+/* css-lint-disable unknownAtRules */
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: Arial, Helvetica, sans-serif;
 }
+/* css-lint-enable unknownAtRules */
 
 * {
   box-sizing: border-box;
