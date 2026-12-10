@@ -20,6 +20,7 @@ const typeLabels: Record<OfferType, string> = {
   "vor-ort": "Vor Ort",
   chat: "Chat",
   email: "E-Mail",
+  messenger: "WhatsApp / SMS",
 };
 
 export default function AngebotePage() {
